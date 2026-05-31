@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rule Cycle Workshop Visualization · 合租规则工作坊数据可视化</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="pixel-field" aria-hidden="true">
+      <span class="cluster c1"></span>
+      <span class="cluster c2"></span>
+      <span class="cluster c3"></span>
+      <span class="cluster c4"></span>
+    </div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark"></span>
+        <span>Rule Cycle Workshop</span>
+      </a>
+      <nav aria-label="Page navigation">
+        <a href="#overview">Overview <small>概览</small></a>
+        <a href="#conflicts">Conflicts <small>冲突</small></a>
+        <a href="#rules">Rules <small>规则</small></a>
+        <a href="#mechanism">Mechanism <small>机制</small></a>
+        <a href="#feedback">Feedback <small>反馈</small></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">2026.05.27 · 6 PolyU international students · co-creation workshop</p>
+          <h1>How Co-living Rules Become Enforceable <span class="zh">合租规则如何被真正执行</span></h1>
+          <p class="lead">A bilingual data story translating early workshop findings into conflict patterns, rule preferences and actionable system mechanisms.</p>
+          <p class="lead zh">基于毕业作品前期工作坊数据，将参与者的冲突经验、规则偏好与执行机制转译为一组可演示的数据叙事。</p>
+          <div class="hero-index" aria-label="数据章节索引">
+            <div><b>01</b><span>Conflict Mapping</span><i></i></div>
+            <div><b>02</b><span>Rule Co-creation</span><i></i></div>
+            <div><b>03</b><span>System Enforcement</span><i></i></div>
+            <div><b>04</b><span>Design Opportunities</span><i></i></div>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#overview">View story <small>查看数据故事</small></a>
+            <a class="button ghost" href="#recommendations">Opportunities <small>设计机会</small></a>
+          </div>
+        </div>
+        <div class="cycle-panel reveal" aria-label="规则周期图">
+          <div class="cycle-core">
+            <span>Rule<br />Cycle</span>
+          </div>
+          <div class="cycle-step s1">Set rules<br /><small>设定规则</small></div>
+          <div class="cycle-step s2">Follow<br /><small>遵守</small></div>
+          <div class="cycle-step s3">If break<br /><small>违规</small></div>
+          <div class="cycle-step s4">Refine<br /><small>调整</small></div>
+          <div class="cycle-step s5">Follow again<br /><small>再次跟进</small></div>
+          <svg viewBox="0 0 460 360" aria-hidden="true">
+            <path class="cycle-path" d="M231 42 C326 42 407 116 407 204 C407 292 328 329 229 329 C130 329 53 286 53 197 C53 108 136 42 231 42Z" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="section photo-section" id="workshop">
+        <div class="section-title reveal">
+          <p class="eyebrow">Workshop Evidence</p>
+          <h2>From Live Co-creation to Research Signals <span>从现场共创到数据洞察</span></h2>
+        </div>
+        <div class="photo-grid reveal">
+          <figure class="photo-main">
+            <img src="./assets/workshop-scene.jpg" alt="合租规则工作坊现场，参与者围坐讨论，主持人在投影前介绍流程" />
+            <figcaption>
+              <b>Session opening</b>
+              <span>Participants entered the “co-living rule lab” scenario to discuss rules, task allocation and conflict handling.</span>
+              <small>现场导入：参与者围绕“合租规则实验室”进入情境，共同讨论规则、任务分配与冲突处理。</small>
+            </figcaption>
+          </figure>
+          <figure class="photo-side">
+            <img src="./assets/workshop-materials.jpg" alt="参与者在圆桌上填写工作坊材料并进行讨论" />
+            <figcaption>
+              <b>Co-creation sheets</b>
+              <span>Paper task cards and scenario forms translated personal experience into comparable rule preferences.</span>
+              <small>材料填写：通过纸面任务卡与场景表单，将个人经验转化为可比较的规则偏好。</small>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="overview" class="section">
+        <div class="section-title reveal">
+          <p class="eyebrow">Executive Summary</p>
+          <h2>Key Findings <span>核心结论</span></h2>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="6">0</span>
+            <span class="metric-label">Participants <small>参与者</small></span>
+            <p>Six PolyU international students living in shared flats.<em>6 位居住在合租房中的理工大国际学生。</em></p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="4">0</span>
+            <span class="metric-label">Problem Groups <small>主要问题组</small></span>
+            <p>Noise, kitchen hygiene, guest boundaries, routines.<em>噪音、厨房/卫生、访客边界、作息。</em></p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="100" data-suffix="%">0</span>
+            <span class="metric-label">Consent <small>规则同意率</small></span>
+            <p>All top rules reached consent.<em>Top 5 共创规则均获得一致同意。</em></p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="4.7">0</span>
+            <span class="metric-label">Realistic Rating <small>真实感评分</small></span>
+            <p>Realism is high; enforcement is weaker.<em>情境真实度最高，但执行可行性偏低。</em></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="conflicts" class="section split">
+        <div class="section-title reveal">
+          <p class="eyebrow">Pain Points</p>
+          <h2>Conflicts Concentrate Around Noise, Hygiene and Boundaries <span>冲突不是分散的，而是聚焦在噪音、卫生与边界</span></h2>
+        </div>
+        <div class="chart-card reveal">
+          <div class="card-head">
+            <h3>Problem Intensity <small>主要问题强度</small></h3>
+            <span>Updated ranking <small>来自新版问题排序</small></span>
+          </div>
+          <div class="bar-chart" aria-label="问题强度条形图">
+            <div class="bar-row" style="--value: 96"><span>Night gaming / movie noise<br /><small>半夜噪音</small></span><i></i><b>High 高</b></div>
+            <div class="bar-row" style="--value: 90"><span>Kitchen mess / unclean toilet<br /><small>厨房脏乱 / 马桶不冲</small></span><i></i><b>High 高</b></div>
+            <div class="bar-row" style="--value: 72"><span>Unauthorized overnight guests<br /><small>未经同意带异性留宿</small></span><i></i><b>Mid 中</b></div>
+            <div class="bar-row" style="--value: 66"><span>Mismatched routines<br /><small>作息冲突</small></span><i></i><b>Mid 中</b></div>
+          </div>
+        </div>
+        <div class="insight-stack">
+          <article class="quote-card reveal">
+            <span>Pain point 01 <small>关键痛点</small></span>
+            <h3>Boundary Violations Become Safety Anxiety</h3>
+            <p>Boundary violations quickly become safety anxiety.<em>极端访客与私人空间侵入，会把生活摩擦升级为安全焦虑。</em></p>
+          </article>
+          <article class="quote-card reveal">
+            <span>Pain point 02 <small>关键痛点</small></span>
+            <h3>The Social Cost of Speaking Up Is High</h3>
+            <p>People tolerate first, then escalate after repetition.<em>参与者常先压抑、冷处理，直到问题重复出现才升级。</em></p>
+          </article>
+          <article class="quote-card reveal">
+            <span>Pain point 03 <small>关键痛点</small></span>
+            <h3>Sensory Frictions Accumulate</h3>
+            <p>Sensory frictions accumulate as ambient stress.<em>气味、脏污、噪音和占用空间构成长期生活压力。</em></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section chart-wall">
+        <div class="section-title reveal">
+          <p class="eyebrow">Quantified Signals</p>
+          <h2>Turning Qualitative Feedback Into Readable Signals <span>把质性反馈转译为可读信号</span></h2>
+        </div>
+        <div class="chart-wall-grid">
+          <article class="chart-card reveal">
+            <div class="card-head">
+            <h3>Conflict Clusters <small>问题类别分布</small></h3>
+              <span>4 problem groups <small>4 个主要问题组</small></span>
+            </div>
+            <canvas id="clusterChart" data-chart="bubble" width="520" height="310" aria-label="问题类别分布图"></canvas>
+          </article>
+          <article class="chart-card reveal">
+            <div class="card-head">
+              <h3>Severity Mix <small>严重度构成</small></h3>
+              <span>High / medium <small>高 / 中</small></span>
+            </div>
+            <div class="stacked-meter" aria-label="严重度构成">
+              <i style="--value:50"><span>High 高 · 2</span></i>
+              <i style="--value:50"><span>Medium 中 · 2</span></i>
+            </div>
+            <p class="chart-note">Night noise and kitchen hygiene are high-frequency issues; overnight guests and routine mismatch are medium-frequency but highly sensitive.<em>新版表格中，夜间噪音与厨房/卫生问题为高频；访客留宿与作息冲突为中频但高敏感问题。</em></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="rules" class="section">
+        <div class="section-title reveal">
+          <p class="eyebrow">Co-created Rules</p>
+          <h2>Rules Move From Moral Reminders to Operational Boundaries <span>共创规则从“道德提醒”转向可操作边界</span></h2>
+        </div>
+        <div class="rule-lane reveal">
+          <article><b>01</b><span>Prior unanimous consent for overnight guests<small>访客留宿需提前告知，并获得全体同意</small></span></article>
+          <article><b>02</b><span>Quiet hours after the agreed time<small>约定深夜安静时间，禁止大声语音、音乐与游戏</small></span></article>
+          <article><b>03</b><span>Keep bathroom clean after use<small>卫生间使用后保持清洁，维护公共卫生底线</small></span></article>
+          <article><b>04</b><span>Share real routines before moving in<small>合租前同步真实作息，提前识别冲突风险</small></span></article>
+          <article><b>05</b><span>No prolonged kitchen waste or dirty pots<small>垃圾、脏锅与厨房残留不得长期堆积</small></span></article>
+        </div>
+      </section>
+
+      <section class="section split reverse">
+        <div class="section-title reveal">
+          <p class="eyebrow">Labour vs Money</p>
+          <h2>Chore Allocation Shows a Clear Pay-to-avoid Tendency <span>家务分配呈现明显的“付费逃避”倾向</span></h2>
+        </div>
+        <div class="donut-wrap reveal">
+          <div class="donut" style="--percent: 67">
+            <span>4 / 6</span>
+          </div>
+          <div>
+            <h3>4 Participants Prefer Paying to Avoid Chores</h3>
+            <p>Payment compensates roommates who do the labour, not an external cleaner.<em>钱不是支付给外部清洁公司，而是补偿实际承担劳动的室友。</em></p>
+          </div>
+        </div>
+        <div class="price-grid reveal">
+          <div><span>Sweeping / mopping<br /><small>扫地拖地</small></span><b>HKD 70 / week</b></div>
+          <div><span>Kitchen cleaning<br /><small>厨房清理</small></span><b>HKD 70 / week</b></div>
+          <div><span>Take out trash<br /><small>倒垃圾</small></span><b>HKD 40 / week</b></div>
+          <div><span>Bathroom cleaning<br /><small>浴室清理</small></span><b>HKD 70 / week</b></div>
+          <div><span>Buy supplies<br /><small>购买日用品</small></span><b>HKD 40 / week</b></div>
+          <div><span>Noise reminder<br /><small>噪音提醒</small></span><b>HKD 70 / week</b></div>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div class="section-title reveal">
+          <p class="eyebrow">Task Pricing</p>
+          <h2>Chore Prices Form Two Compensation Bands <span>家务价格形成两档补偿</span></h2>
+        </div>
+        <div class="chart-card reveal">
+          <div class="card-head">
+            <h3>Weekly Payment <small>每周付费对比</small></h3>
+            <span>HKD / week</span>
+          </div>
+          <div class="bar-chart compact" aria-label="任务价格条形图">
+            <div class="bar-row" style="--value:100"><span>Sweeping<br /><small>扫地拖地</small></span><i></i><b>70</b></div>
+            <div class="bar-row" style="--value:100"><span>Kitchen<br /><small>厨房清理</small></span><i></i><b>70</b></div>
+            <div class="bar-row" style="--value:57"><span>Trash<br /><small>倒垃圾</small></span><i></i><b>40</b></div>
+            <div class="bar-row" style="--value:100"><span>Bathroom<br /><small>浴室清理</small></span><i></i><b>70</b></div>
+            <div class="bar-row" style="--value:57"><span>Supplies<br /><small>购买日用品</small></span><i></i><b>40</b></div>
+            <div class="bar-row" style="--value:100"><span>Noise reminder<br /><small>噪音提醒</small></span><i></i><b>70</b></div>
+          </div>
+        </div>
+        <div class="chart-card reveal">
+          <div class="card-head">
+            <h3>Labour vs Money <small>劳动 vs 付费</small></h3>
+            <span>6 participants</span>
+          </div>
+          <canvas id="labourChart" data-chart="donut" width="520" height="330" aria-label="劳动与付费偏好图"></canvas>
+        </div>
+      </section>
+
+      <section id="mechanism" class="section">
+        <div class="section-title reveal">
+          <p class="eyebrow">Conflict Mechanism</p>
+          <h2>Participants Prefer System-mediated Escalation Over Repeated Interpersonal Negotiation <span>参与者想要系统介导，而不是反复做人情沟通</span></h2>
+        </div>
+        <div class="matrix">
+          <article class="matrix-card reveal">
+            <span>Communication <small>沟通风格</small></span>
+            <h3>Direct Confrontation Dominates Night-noise Scenarios</h3>
+            <div class="people">
+              <i>P1</i><i>P4</i><i>P5</i><i>P6</i>
+            </div>
+            <p>Four participants chose direct confrontation for night noise.<em>新版表格中，4 位参与者在半夜噪音场景选择直接对质。</em></p>
+          </article>
+          <article class="matrix-card reveal accent">
+            <span>Escalation <small>升级偏好</small></span>
+            <h3>Escalation Appears After Reminders Fail</h3>
+            <div class="people">
+              <i>P2</i><i>P3</i><i>P5</i>
+            </div>
+            <p>Three participants shift to parents, fines or device purchase after reminders fail.<em>重复噪音且提醒无效时，3 位参与者倾向升级到父母、罚款或设备购买。</em></p>
+          </article>
+          <article class="matrix-card reveal">
+            <span>Punishment <small>惩罚机制</small></span>
+            <h3>Digital Freeze + Deposit Deduction</h3>
+            <div class="signal-bars"><i></i><i></i><i></i><i></i></div>
+            <p>Enforceable sanctions outperform moral persuasion.<em>参与者更相信可执行惩罚，而非道德感化。</em></p>
+          </article>
+        </div>
+        <div class="mechanism-flow reveal" aria-label="事件驱动规则机制">
+          <div>New issue<br /><small>新问题出现</small></div>
+          <span></span>
+          <div>Affected person initiates<br /><small>受影响者发起</small></div>
+          <span></span>
+          <div>Anonymous reminder<br /><small>系统匿名提醒</small></div>
+          <span></span>
+          <div>Escalate if repeated<br /><small>重复违规升级</small></div>
+          <span></span>
+          <div>Refine immediately<br /><small>规则即时调整</small></div>
+        </div>
+      </section>
+
+      <section class="section chart-wall">
+        <div class="section-title reveal">
+          <p class="eyebrow">Communication & Enforcement</p>
+          <h2>Conflict Handling Shifts From Confrontation to System Action <span>冲突处理从个人对质转向系统动作</span></h2>
+        </div>
+        <div class="chart-wall-grid three">
+          <article class="chart-card reveal">
+            <div class="card-head">
+              <h3>Noise Scenario <small>噪音场景反应</small></h3>
+              <span>updated from two noise scenarios</span>
+            </div>
+            <canvas id="commChart" data-chart="columns" width="460" height="330" aria-label="沟通风格人数图"></canvas>
+          </article>
+          <article class="chart-card reveal">
+            <div class="card-head">
+              <h3>Reward Preference <small>奖励偏好</small></h3>
+              <span>qualitative polarity</span>
+            </div>
+            <div class="preference-scale">
+              <div><b>Preferred <small>偏好</small></b><span>Skill barter <small>技能互换</small></span><span>Daily favors <small>日常小恩惠</small></span><span>Relationship oil <small>人情润滑</small></span></div>
+              <div><b>Rejected <small>不偏好</small></b><span>Money for normal behavior <small>正常行为金钱奖励</small></span><span>Reward for not breaking rules <small>不违规即奖励</small></span></div>
+            </div>
+          </article>
+          <article class="chart-card reveal">
+            <div class="card-head">
+              <h3>Punishment Ladder <small>惩罚层级</small></h3>
+              <span>from friction to major violation</span>
+            </div>
+            <div class="ladder">
+              <div><i>1</i><span>Network speed limit<br /><small>网络限速</small></span></div>
+              <div><i>2</i><span>Permission freeze<br /><small>锁定权限</small></span></div>
+              <div><i>3</i><span>Deposit deduction<br /><small>押金扣除</small></span></div>
+              <div><i>4</i><span>Arbitration / eviction<br /><small>仲裁 / 驱逐</small></span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="feedback" class="section split">
+        <div class="section-title reveal">
+          <p class="eyebrow">Questionnaire</p>
+          <h2>Scenarios Feel Realistic, but Enforcement Remains the Design Gap <span>情境真实，但执行设计仍是缺口</span></h2>
+        </div>
+        <div class="radar-card reveal">
+          <canvas id="radar" width="520" height="390" aria-label="反馈评分雷达图"></canvas>
+        </div>
+        <div class="score-list reveal">
+          <div><span>Realistic<br /><small>真实</small></span><i style="--value:94"></i><b>4.7</b></div>
+          <div><span>Value<br /><small>价值</small></span><i style="--value:86"></i><b>4.3</b></div>
+          <div><span>Think clearly<br /><small>思考清晰</small></span><i style="--value:80"></i><b>4.0</b></div>
+          <div><span>Comfort<br /><small>自在</small></span><i style="--value:74"></i><b>3.7</b></div>
+          <div><span>Easy to follow<br /><small>容易跟随</small></span><i style="--value:74"></i><b>3.7</b></div>
+          <div><span>Would use<br /><small>会使用系统</small></span><i style="--value:70"></i><b>3.5</b></div>
+          <div><span>Recommend<br /><small>推荐</small></span><i style="--value:70"></i><b>3.5</b></div>
+          <div><span>Rules work<br /><small>规则可行</small></span><i style="--value:66"></i><b>3.3</b></div>
+        </div>
+      </section>
+
+      <section class="section split reverse">
+        <div class="section-title reveal">
+          <p class="eyebrow">Design Gap</p>
+          <h2>The Gap Between the Highest and Lowest Scores Reveals the Opportunity <span>最高分与最低分之间的差距说明了机会点</span></h2>
+        </div>
+        <div class="gap-card reveal">
+          <div>
+            <span>Highest <small>最高</small></span>
+            <strong>4.7</strong>
+            <p>Realistic <em>真实感</em></p>
+          </div>
+          <i></i>
+          <div>
+            <span>Lowest <small>最低</small></span>
+            <strong>3.3</strong>
+            <p>Rules would work <em>规则可行</em></p>
+          </div>
+        </div>
+        <div class="chart-card reveal">
+          <div class="card-head">
+            <h3>Rule Cycle Alignment Map <small>Rule Cycle 对齐</small></h3>
+            <span>research synthesis</span>
+          </div>
+          <div class="alignment-map">
+            <div style="--value:88"><span>Set rules<br /><small>设定规则</small></span><i></i><b>Affected person initiates <small>受影响者发起</small></b></div>
+            <div style="--value:82"><span>Follow<br /><small>遵守</small></span><i></i><b>Money + digital enforcement <small>金钱 + 数字执行</small></b></div>
+            <div style="--value:78"><span>If break<br /><small>违规</small></span><i></i><b>System-mediated escalation <small>系统介导升级</small></b></div>
+            <div style="--value:92"><span>Refine<br /><small>调整</small></span><i></i><b>Event-triggered <small>事件驱动</small></b></div>
+            <div style="--value:64"><span>Follow again<br /><small>再次跟进</small></span><i></i><b>Needs interview validation <small>需深访验证</small></b></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="recommendations" class="section final-band">
+        <div class="section-title reveal">
+          <p class="eyebrow">Design Opportunities</p>
+          <h2>Next Design Opportunities <span>下一步设计方向</span></h2>
+        </div>
+        <div class="opportunity-grid">
+          <article class="reveal">
+            <span>01</span>
+            <h3>Give Initiation Power to the Affected Person</h3>
+            <p>Let rules start from concrete harmed interests.<em>避免权责不清，让规则从具体受损经验出发。</em></p>
+          </article>
+          <article class="reveal">
+            <span>02</span>
+            <h3>Build Enforcement Into the System</h3>
+            <p>Use reminders, permission limits, deposit deduction and arbitration instead of persuasion alone.<em>用提醒、限权、押金扣除、仲裁替代单纯劝说。</em></p>
+          </article>
+          <article class="reveal">
+            <span>03</span>
+            <h3>Reward Generosity, Not Basic Compliance</h3>
+            <p>Reward skill barter or small favors, not the absence of violations.<em>奖励应是技能互换或顺手帮忙，而非基本合规的金钱补偿。</em></p>
+          </article>
+          <article class="reveal">
+            <span>04</span>
+            <h3>Use Event-triggered Rule Refinement</h3>
+            <p>Participants rejected fixed monthly reviews and preferred immediate adjustment after issues occur.<em>参与者拒绝固定月会，偏好问题出现后即时修订。</em></p>
+          </article>
+        </div>
+        <p class="next-note">Updated next step: recruit 6–12 target users for 1-on-1 interviews based on the top five real conflict scenarios.<em>后续研究更新：基于前 5 个真实冲突场景，招募 6–12 位有类似经历的目标用户进行一对一深访。</em></p>
+      </section>
+    </main>
+
+    <footer>
+      <span>Workshop Data Extraction Report · Yi & Venus · 2026</span>
+      <span>Bilingual visualization by Codex</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
